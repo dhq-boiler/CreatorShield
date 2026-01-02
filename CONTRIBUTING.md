@@ -4,7 +4,7 @@
 
 CreatorShield SNSは、クリエイターを守るという共通の目標に向かって、様々な形での貢献を歓迎しています。
 
-## 🌈 貢献の種類
+## 貢献の種類
 
 ### コードによる貢献
 
@@ -24,7 +24,7 @@ CreatorShield SNSは、クリエイターを守るという共通の目標に向
 - セキュリティ監査
 - 法的アドバイス
 
-## 🚀 始め方
+## 始め方
 
 ### 1. 開発環境のセットアップ
 
@@ -56,7 +56,7 @@ bin/dev
 
 大きな機能を追加する前に、必ずIssueまたはDiscussionで提案してください。重複作業を避け、方向性を確認するためです。
 
-## 📝 Pull Requestのワークフロー
+## Pull Requestのワークフロー
 
 ### 1. Forkとブランチ作成
 
@@ -119,7 +119,7 @@ git push origin feature/your-feature-name
 2. PRテンプレートに従って説明を記入
 3. レビュアーを待つ
 
-## ✅ Pull Requestのチェックリスト
+## Pull Requestのチェックリスト
 
 - [ ] コードはRuboCopの基準を満たしている
 - [ ] 新機能にはテストが含まれている
@@ -128,7 +128,7 @@ git push origin feature/your-feature-name
 - [ ] コミットメッセージが明確である
 - [ ] PRの説明が十分である
 
-## 🎨 コーディング規約
+## コーディング規約
 
 ### Ruby/Rails
 
@@ -154,7 +154,7 @@ git push origin feature/your-feature-name
 - FactoryBotでテストデータを作成
 - カバレッジ80%以上を目指す
 
-## 🐛 バグ報告
+## バグ報告
 
 バグを発見した場合、以下の情報を含めてIssueを作成してください:
 
@@ -165,7 +165,7 @@ git push origin feature/your-feature-name
 - **環境情報**: OS、ブラウザ、Railsバージョンなど
 - **スクリーンショット**: あれば添付
 
-## 💡 機能提案
+## 機能提案
 
 新機能を提案する場合:
 
@@ -173,20 +173,20 @@ git push origin feature/your-feature-name
 2. Discussionsで議論を開始（大きな機能の場合）
 3. 提案の背景、目的、実装案を明確に説明
 
-## 🔐 セキュリティ脆弱性の報告
+## セキュリティ脆弱性の報告
 
 セキュリティ上の問題を発見した場合、**公開Issueではなく**以下に報告してください:
 
 - Email: security@creatorshield.example.com（設定予定）
 - PGP Key: [公開鍵]（設定予定）
 
-## 📞 質問とサポート
+## 質問とサポート
 
 - **一般的な質問**: [GitHub Discussions](https://github.com/[your-org]/creatorshield-sns/discussions)
 - **技術的な質問**: [Stack Overflow](https://stackoverflow.com/questions/tagged/creatorshield-sns)
 - **リアルタイムチャット**: [Discord](https://discord.gg/[invite-link])（準備中）
 
-## 🏆 貢献者の認定
+## 貢献者の認定
 
 すべての貢献者は [CONTRIBUTORS.md](CONTRIBUTORS.md) に記載されます。また、以下の形で認定されます:
 
@@ -194,11 +194,11 @@ git push origin feature/your-feature-name
 - 大きな貢献にはソーシャルメディアで感謝を表明
 - 年間MVPの選出（投票制）
 
-## 📜 ライセンスへの同意
+## ライセンスへの同意
 
 貢献することで、あなたの貢献がAGPL-3.0ライセンスの下で公開されることに同意したものとみなされます。
 
-## 🙏 最後に
+## 最後に
 
 あなたの貢献が、世界中のクリエイターを守る力になります。小さな貢献も大きな貢献も、すべてが価値あるものです。
 
