@@ -32,7 +32,7 @@ CreatorShield SNSは、**透明性**、**民主性**、**メリトクラシー**
 
 #### 現在のメンバー
 
-- [プロジェクト発起人の名前] - Founder & Lead Developer
+- dhq_boiler - Founder & Lead Developer
 - （今後追加されます）
 
 ### 3. Maintainers（メンテナー）

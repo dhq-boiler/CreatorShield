@@ -221,9 +221,9 @@ WickやBlueskyなど、新しいSNSの試みはありますが、企業アカウ
 
 ## 📞 お問い合わせ
 
-- **プロジェクトリーダー**: [あなたの名前/ハンドル]
-- **Email**: [メールアドレス]
-- **Twitter/X**: [@your_handle]
+- **プロジェクトリーダー**: dhq_boiler
+- **Email**: dhq_boiler@live.jp
+- **Twitter/X**: @dhq_boiler
 
 ---
 
